@@ -1,10 +1,10 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,40:1a3a4a,100:2c5364&height=200&section=header&text=Mohammed%20Saqib&fontSize=48&fontColor=e0f7fa&fontAlignY=55&desc=Software%20Tester%20%7C%20QA%20Engineer%20%7C%20Automation%20Learner&descSize=16&descAlignY=76&descColor=4DD0E1&animation=fadeIn&stroke=4DD0E1&strokeWidth=1" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,40:1a3a4a,100:2c5364&height=200&section=header&text=Mohammed%20Saqib&fontSize=48&fontColor=e0f7fa&fontAlignY=55&desc=SDET%20%7C%20QA%20Automation%20Engineer%20%7C%20Python&descSize=16&descAlignY=76&descColor=4DD0E1&animation=fadeIn&stroke=4DD0E1&strokeWidth=1" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1000&color=4DD0E1&center=true&vCenter=true&width=650&height=45&lines=Final-year+MCA+%7C+Targeting+QA+%2F+SDET+Roles;Python+%7C+Selenium+%7C+Manual+%26+Automation+Testing;Real+tests.+Real+bugs.+Real+documentation.;Building+in+public+--+every+commit+counts." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1000&color=4DD0E1&center=true&vCenter=true&width=650&height=45&lines=MCA+Graduate+%7C+Targeting+SDET+%2F+QA+Automation+Roles;Python+%7C+Pytest+%7C+Selenium+%7C+API+Testing;I+find+the+bug+before+your+users+do.;Building+in+public+--+every+commit+counts." alt="Typing SVG" />
 
 <br/><br/>
 
@@ -17,7 +17,7 @@
 <a href="mailto:mohammedsaqib532@gmail.com">
   <img src="https://img.shields.io/badge/Email-mohammedsaqib532%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
-<img src="https://img.shields.io/badge/Location-Bengaluru%2C%20India-34A853?style=for-the-badge&logo=google-maps&logoColor=white" alt="Location"/>
+<img src="https://img.shields.io/badge/Location-Karnataka%2C%20India-34A853?style=for-the-badge&logo=google-maps&logoColor=white" alt="Location"/>
 
 </div>
 
@@ -25,14 +25,17 @@
 
 ## About Me
 
-I am a final-year **MCA student** from Karnataka, actively transitioning into a **Software Tester / QA Engineer** role with a long-term goal of becoming an **SDET**.
+I recently completed my **MCA** (Karnataka State Open University, 2026) and I am moving into **SDET / QA Automation Engineer** roles, with Python as my main language.
 
-My approach is grounded in fundamentals - disciplined test case design, structured documentation, and hands-on automation practice. I build real projects, write real test cases, and document real bugs. No filler, no shortcuts.
+My approach is grounded in fundamentals: disciplined test case design, structured documentation, and hands-on automation practice. I build real projects, write real test cases, and document real bugs. No filler, no shortcuts.
 
 - **Primary Language:** Python
-- **Current Focus:** Selenium WebDriver, UI automation, pytest-based test frameworks, CI/CD integration
-- **Actively applying** to QA / Software Testing roles in Bengaluru
-- **Learning publicly** - every project is documented and traceable
+- **Current Focus:** pytest frameworks, Selenium WebDriver, API testing, CI/CD with GitHub Actions, AI-assisted testing
+- **Final-year project:** CodeMentor, an AI-guided coding IDE (details below)
+- **Credentials:** MCA (KSOU, 2026), KSET 2026 in Computer Science (tentative result)
+- **Experience:** professional background in technical support and credentialing, including mentoring juniors and new joinees
+- **Targeting:** SDET / QA Automation roles in Bengaluru and Mysuru, and open to teaching and technical writing roles
+- **Learning publicly:** every project is documented and traceable
 
 ---
 
@@ -78,8 +81,21 @@ My approach is grounded in fundamentals - disciplined test case design, structur
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Groq API](https://img.shields.io/badge/Groq%20API-FF6B35?style=flat-square)
 ![Tally ERP 9](https://img.shields.io/badge/Tally%20ERP%209-1A237E?style=flat-square)
+
+**App Development (CodeMentor)**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+
+**AI & Emerging**
+
+![LLM Integration](https://img.shields.io/badge/LLM%20Integration-6C3483?style=flat-square)
+![AI Test Generation](https://img.shields.io/badge/AI%20Test%20Generation-8E44AD?style=flat-square)
+![Groq API](https://img.shields.io/badge/Groq%20API-FF6B35?style=flat-square)
+![Llama 3](https://img.shields.io/badge/Llama%203-1ABC9C?style=flat-square)
 
 **3D & Design**
 
@@ -88,26 +104,30 @@ My approach is grounded in fundamentals - disciplined test case design, structur
 ![Womp 3D](https://img.shields.io/badge/Womp%203D-2D2D2D?style=flat-square)
 ![3D Modeling](https://img.shields.io/badge/3D%20Modeling-37474F?style=flat-square)
 
-**AI & Emerging**
-
-![LLM Integration](https://img.shields.io/badge/LLM%20Integration-6C3483?style=flat-square)
-![AI Test Generation](https://img.shields.io/badge/AI%20Test%20Generation-8E44AD?style=flat-square)
-![Llama 3](https://img.shields.io/badge/Llama%203-1ABC9C?style=flat-square)
-
 ---
 
 ## Featured Projects
 
-> These are the six repos that define my current portfolio. Each is a working, documented artifact - not a tutorial clone.
-
 | Project | Description | Stack |
 |---|---|---|
+| **CodeMentor** (final-year MCA project) | AI-powered desktop IDE that teaches coding by having you type the code yourself. Gives line-by-line live review with inline hints, an interactive terminal, streaming tutor chat, and exercise tracking. The AI guides and explains instead of handing over answers. | `Python` `FastAPI` `React` `Electron` `Monaco` `Groq` |
 | [**TestForge**](https://github.com/saqib777/Testforge) | Multi-language test orchestration framework with a Node.js REST API, HTML dashboard, and CI/CD pipeline. Supports Python, Java, and JavaScript test suites from a single control layer. | `Python` `Java` `JavaScript` `Node.js` `pytest` `Maven` `GitHub Actions` |
-| [**TestMind AI**](https://github.com/saqib777/testmind-ai) | AI-powered test case generator built on Groq API and Llama 3. Takes a feature description and produces structured test cases via a state-machine parser and CLI entry point. | `Python` `Groq API` `Llama 3` `CLI` |
-| [**SDET Automation Framework**](https://github.com/saqib777/sdet-automation-framework) | Structured automation framework covering Page Object Model, reusable utilities, assertion layers, and test reporting — built to reflect real-world SDET-level architecture. | `Python` `Selenium` `pytest` `POM` |
-| [**Selenium UI Automation**](https://github.com/saqib777/Selenium_UI_Automation_Project) | End-to-end UI automation against real web applications using Selenium WebDriver. Covers locator strategies, explicit/implicit waits, form interactions, and cross-browser coverage. | `Python` `Selenium` `WebDriver` `pytest` |
-| [**CI Integration Project**](https://github.com/saqib777/CI-integration-Project) | Standalone CI/CD project demonstrating GitHub Actions integration with a Python test suite. Built from scratch to understand pipeline configuration, test triggers, and artifact reporting. | `GitHub Actions` `Python` `pytest` `YAML` |
-| [**Software Testing Projects**](https://github.com/saqib777/Software_Testing_Projects) | End-to-end manual and automation testing suite covering real web applications. Includes structured test plans, detailed test cases, execution logs, and traceability matrices. | `Selenium` `pytest` `Python` `Katalon` |
+| [**TestMind AI**](https://github.com/saqib777/testmind-ai) | AI-powered test case generator. Describe a software feature in plain English and get structured, ready-to-review test cases from a CLI. Featured in my first video on the Break By Design channel. | `Python` `Llama 3` `CLI` |
+| [**SDET Automation Framework**](https://github.com/saqib777/sdet-automation-framework) | Modular, CI-integrated framework with Page Object Model, UI and API suites, driver factory, shared fixtures, and a GitHub Actions pipeline. | `Python` `Selenium` `pytest` `Requests` `GitHub Actions` |
+| [**Selenium UI Automation**](https://github.com/saqib777/Selenium_UI_Automation_Project) | Hands-on UI automation journey with Selenium: locator strategies, waits, form interactions, and debugging notes against real web applications. | `Python` `Selenium` `WebDriver` `pytest` |
+| [**CI Integration Project**](https://github.com/saqib777/CI-integration-Project) | Built from scratch to understand GitHub Actions pipelines: test triggers, configuration, and artifact reporting for a Python test suite. | `GitHub Actions` `Python` `pytest` `YAML` |
+| [**Software Testing Projects**](https://github.com/saqib777/Software_Testing_Projects) | Manual and functional test cases from real practice sites like DemoQA, BookCart, and TestSheepNZ, with test plans, execution logs, and traceability matrices. | `Test Plans` `Test Cases` `Selenium` `Katalon` |
+
+**More repositories**
+
+| Repository | What it is |
+|---|---|
+| [**Bug-Reports-Portfolio**](https://github.com/saqib777/Bug-Reports-Portfolio) | Structured real-world bug reports with severity, reproduction steps, and expected vs actual results |
+| [**demoqa-test-cases**](https://github.com/saqib777/demoqa-test-cases) | Well-structured test documentation reference built on DemoQA |
+| [**dsa-journal**](https://github.com/saqib777/dsa-journal) | Python DSA solutions with pytest tests, complexity notes, and CI, organised by category |
+| [**leetcode-solutions**](https://github.com/saqib777/leetcode-solutions) | Easy, Medium, and Hard problems with inline tests |
+| [**getting-started-guides**](https://github.com/saqib777/getting-started-guides) | Short guides on Git, Python, pytest, Selenium, API testing, and CI/CD |
+| [**automation-scripts**](https://github.com/saqib777/automation-scripts) | Selenium POM, API tests, and GitHub Actions CI |
 
 > Browse all repositories: [github.com/saqib777?tab=repositories](https://github.com/saqib777?tab=repositories)
 
@@ -117,12 +137,17 @@ My approach is grounded in fundamentals - disciplined test case design, structur
 
 | Area | Detail | Status |
 |---|---|---|
-| **TestMind AI** | AI-powered test case generation using Groq API and Llama 3 | `Shipped` |
-| **TestForge** | Multi-language test orchestration framework with REST API and dashboard | `Shipped` |
-| **CI Integration** | GitHub Actions pipelines for automated test execution | `Active` |
-| **Selenium WebDriver** | UI automation with Python — locators, waits, Page Object Model | `Active` |
-| **DSA Journal** | Daily Python solutions with test cases and complexity notes | `Streak Maintained` |
-| **QA Job Applications** | Active sprint targeting Bengaluru-based Software Testing roles | `In Progress` |
+| **CodeMentor** | Final-year project: testing against a scenario sheet, polishing UI and AI tutoring behaviour, finishing the project report | `Active` |
+| **SDET / QA Roadmap** | Structured restart: pytest, Selenium, API testing, CI/CD, and framework design | `Active` |
+| **Portfolio Website** | Interactive scroll journey from mountains to deep sea to space | `Building` |
+| **DSA Journal** | Python solutions with test cases and complexity notes | `Ongoing` |
+| **Job Search** | SDET / QA Automation roles in Bengaluru and Mysuru | `In Progress` |
+
+---
+
+## Beyond Testing
+
+I also write poetry under the pen name **Astro Poet**. The [Astro Poet website](https://saqib777.github.io/astro-poet) has a filterable index and individual pages for 50 poems, built with a nebula and starfield look and deployed on GitHub Pages.
 
 ---
 
@@ -140,11 +165,10 @@ My approach is grounded in fundamentals - disciplined test case design, structur
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=saqib777&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=4DD0E1&icon_color=4DD0E1&text_color=c9d1d9&count_private=true" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=saqib777&theme=github_dark" height="150" />
+&nbsp;&nbsp;
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=saqib777&theme=github_dark&utcOffset=5.5" height="150" />
 
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=saqib777&theme=github-compact&bg_color=0d1117&color=4DD0E1&line=4DD0E1&point=ff6b6b&hide_border=true" width="100%" />
 
 </div>
 
@@ -152,7 +176,7 @@ My approach is grounded in fundamentals - disciplined test case design, structur
 
 ## Writing & Knowledge Sharing
 
-I document my testing journey and share insights on LinkedIn - covering test design, real bug findings, automation experiments, and career progress.
+I document my testing journey on LinkedIn and on my YouTube channel, Break By Design, covering test design, real bug findings, automation experiments, and AI in testing.
 
 **[Follow along on LinkedIn](https://www.linkedin.com/in/mohammed-saqib-b2771836b/)**
 
