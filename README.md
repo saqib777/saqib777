@@ -25,7 +25,7 @@
 
 ## About Me
 
-I recently completed my **MCA** (Karnataka State Open University, 2026) and I am moving into **SDET / QA Automation Engineer** roles, with Python as my main language.
+I recently completed my **MCA** (Karnataka State Open University, 2026) and I am moving into **SDET/QA Automation Engineer** roles, with Python as my main language.
 
 My approach is grounded in fundamentals: disciplined test case design, structured documentation, and hands-on automation practice. I build real projects, write real test cases, and document real bugs. No filler, no shortcuts.
 
