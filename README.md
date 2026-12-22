@@ -8,7 +8,7 @@
 
 ## Test session summary
 
-| | |
+| Item | Detail |
 |---|---|
 | **Role I am after** | SDET / QA Automation Engineer, Bengaluru and Mysuru |
 | **Main language** | Python |
